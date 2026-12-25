@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SSH GPU servers",
+    "description": "Manage SSH GPU servers from DSH: a live per-server and cross-server GPU occupancy view (utilization, memory, temperature and the compute process on each card), connection profiles in the settings page, per-server usage notes the agent reads before working on a host, and remote execution that behaves like a local shell — one persistent shell per session and server, so cd, exported variables and conda environments survive between calls, with connection reuse keeping follow-up commands fast. Long-running remote tasks are mirrored into the native background-job registry (live output, cancellation, wake on completion), and files can be read or written remotely without escaping. SSH runs through the system ssh client, so keys, agent, known_hosts and ~/.ssh/config keep working; secrets stay in the DSH credential store.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,15 @@
+# dsh-plugin-ssh — host composition bundle
+#
+# One fiber, single entry: the fiber registers its own tools and mounts its own
+# browser RPC channel, so subpath fibers never appear in the loader graph
+# (profile-installed packages resolve bare peer imports from their own
+# node_modules, and only the package-root entry is loaded as a fiber).
+#
+#   ssh-service → ctx.sshTools (SSH runner + GPU collector + job registry) and
+#                 the ssh_* tools and the /ssh settings channel.
+
+- insert:
+    - id: ssh-service
+      name: dsh-plugin-ssh
+      config:
+        enabled: true
