@@ -6,6 +6,14 @@
 
 > 查看所有已配置服务器的 GPU，按剩余显存排序。列出至少有 16 GiB 可用显存的卡，暂时不要提交任务。
 
+## 界面预览
+
+| 显卡占用 | 远程工作区与任务队列 |
+| :---: | :---: |
+| [![查看每张卡的显存、利用率和温度](docs/images/gpu.png)](docs/images/gpu.png) | [![查看工作区绑定、各服务器的任务队列和最近操作](docs/images/workspace.png)](docs/images/workspace.png) |
+
+以上为基于实际截图制作的脱敏示意图，点击可查看大图。
+
 ## 安装
 
 需要 DeepSeek Harness `^0.3.0-rc.3`、Node.js `^24.22.3 || >=26.13.1`、pnpm 和系统 `ssh`。远程持久会话使用 Bash，工作区和任务队列需要远端有 Python 3。默认 GPU 查询使用 `nvidia-smi`。
